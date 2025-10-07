@@ -1,0 +1,18 @@
+{
+    "remotePath": "htdocs/Bootstrap",
+    "host": "ftpupload.net",
+    "username": "if0_39956400e",
+    "password": "8FAoZMuYqATd",
+    "port": 21,
+    "secure": false,
+    "protocol": "ftp",
+    "uploadOnSave": false,
+    "passive": false,
+    "debug": false,
+    "privateKeyPath": null,
+    "passphrase": null,
+    "agent": null,
+    "allow": [],
+    "success": [],
+    "path": ""
+}
